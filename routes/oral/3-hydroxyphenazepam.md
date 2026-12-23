@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Faster than phenazepam but still long: heavy sedation, muscle looseness and forgetfulness within an hour or so, stretching into the next day.
 
 ## Timeline for this route
 

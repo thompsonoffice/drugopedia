@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Over two to three hours a mild looseness, warmth and slight drunkenness, with dizziness and clumsiness. Absorption saturates, so it levels off unpredictably.
 
 ## Timeline for this route
 

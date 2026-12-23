@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+A salty, soapy liquid that comes on in fifteen to thirty minutes: warm, sociable, tactile, a bit like being tipsy without the heaviness. Slightly too much flips into vomiting and sudden unrousable sleep.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Given as suppositories in medicine, mainly when a patient cannot swallow. Absorp
 
 ## How this route feels different
 
-Onset sits between swallowing and snorting. It is mostly used medically; experiences vary because absorption is uneven.
+Slow and fairly long: relief creeps in over half an hour or more as dull warmth and drowsiness, with uneven strength.
 
 ## Timeline for this route
 

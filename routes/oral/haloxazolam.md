@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Used for sleep in Japan. Drowsiness within an hour and a long night, with morning grogginess.
 
 ## Timeline for this route
 

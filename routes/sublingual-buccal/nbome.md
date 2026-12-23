@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Under the tongue or in the cheek: faster than swallowing.
+An intensely bitter, metallic taste with a numb, tingling mouth. Within half an hour to two hours comes a harsh, electric rush: vivid visuals, racing heart, muscle tension, cold hands and confusion that can become panic, overheating or seizures. A bitter tab is a warning sign that it is not LSD, and deaths have occurred.
 
 ## Timeline for this route
 

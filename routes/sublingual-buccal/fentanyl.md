@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Slower and steadier than injecting or snorting, faster than swallowing for some drugs. There is no rush; people describe a gradual settling.
+The tablet or film stings or tastes bitter, and within ten to fifteen minutes pain drops with a sudden warm sleepiness and dizziness. It is brief, and these products are only safe for people already tolerant to opioids.
 
 ## Timeline for this route
 

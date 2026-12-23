@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for anesthesia, seizures, or emergencies, with monitoring of breathing and blood pressure.
+Into a vein: Warm flushing, metallic taste, dizziness and a burning vein, especially if pushed quickly, followed by drowsiness.
+
+Into a muscle: A sore, bulky injection, then mild sleepiness within twenty minutes.
+
+Under the skin: Not recommended because it irritates tissue. No meaningful account.
 
 ## Timeline for this route
 

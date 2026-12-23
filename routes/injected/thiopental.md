@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for anesthesia, seizures, or emergencies, with monitoring of breathing and blood pressure.
+Into a vein: A garlic or onion taste, a few seconds of swimming heaviness, then nothing. Waking comes within minutes with a long hangover.
+
+Into a muscle: Not suitable. The alkaline drug injures muscle and no normal experience exists.
+
+Under the skin: Causes tissue damage and pain and is not a real route of use.
 
 ## Timeline for this route
 

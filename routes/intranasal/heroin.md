@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+Snorting powder heroin skips the sudden IV shock and builds over 5 to 15 minutes into a heavy, enveloping warmth, complete quiet of physical and emotional pain, pinpoint pupils, and long sleepy nodding.
 
 ## Timeline for this route
 

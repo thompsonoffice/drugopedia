@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Within half an hour a rolling, warm, chatty euphoria with sweating and jaw clenching, less sharp than by nose.
 
 ## Timeline for this route
 

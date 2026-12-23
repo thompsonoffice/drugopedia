@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+A lasting metallic taste is the signature. Sleepiness comes within half an hour, and staying up can bring odd behavior with no memory.
 
 ## Timeline for this route
 

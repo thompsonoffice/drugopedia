@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Very gradual. Over a couple of hours a dull, blunted calm that takes the edge off shakes and nerves, then lingers into the next day.
 
 ## Timeline for this route
 

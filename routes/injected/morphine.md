@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Within seconds a prickling, heavy heat moves through legs, belly, chest and face, often with intense itching and a pressing weight. Then it sinks into nodding, dreamlike calm. The histamine sting is a morphine signature.
+
+Into a muscle: A sore muscle, then over ten to twenty minutes warmth and weight gather without a distinct wave. Pain stops mattering and sleepiness follows.
+
+Under the skin: The slowest injected form: a small burning welt, then a gentle tide of drowsiness and relief over twenty minutes or so.
 
 ## Timeline for this route
 

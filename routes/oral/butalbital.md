@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+In headache combinations: a tipsy, floaty relaxation and drowsiness with the pain easing, followed by rebound headaches with frequent use.
 
 ## Timeline for this route
 

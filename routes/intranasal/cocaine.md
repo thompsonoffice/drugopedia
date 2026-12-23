@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Snorted cocaine numbs the nostrils and throat swiftly, surging within minutes into sharp, confident, talkative alertness, elevated heart rate, and electric ego-lift — followed quickly by a restless, irritable comedown that pushes compulsive redosing.
 
 ## Timeline for this route
 

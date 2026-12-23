@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for anesthesia, seizures, or emergencies, with monitoring of breathing and blood pressure.
+Into a vein: Unlike faster barbiturates it takes many minutes to reach full effect: a creeping heaviness that keeps deepening.
+
+Into a muscle: A slow, dull sedation over an hour or more with a sore site.
+
+Under the skin: Irritating and slow. Mostly described in palliative care as gradual quiet and sleep.
 
 ## Timeline for this route
 

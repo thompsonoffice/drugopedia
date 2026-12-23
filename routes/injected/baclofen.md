@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for anesthesia, seizures, or emergencies, with monitoring of breathing and blood pressure.
+Into a vein: Not a standard route. Baclofen for spasticity is given into the spinal fluid by pump, and intravenous experience is essentially undocumented.
+
+Into a muscle: No established muscle injection exists, so there is no reliable account of how it feels.
+
+Under the skin: Not used under the skin. The felt effect by this route is unknown.
 
 ## Timeline for this route
 

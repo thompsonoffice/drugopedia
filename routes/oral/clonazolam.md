@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Extremely potent. Within half an hour people can lose judgment and memory, feeling sober while barely coherent, then sleep for many hours.
 
 ## Timeline for this route
 

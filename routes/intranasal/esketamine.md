@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+In clinic: bitter drip, then within ten minutes floating, distorted distance and time, dizziness, gone in about two hours.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Over one to two hours worry smooths out and muscles ease, with a mellow, mildly sociable calm that many find less knockout than alprazolam. Drowsiness lingers.
 
 ## Timeline for this route
 

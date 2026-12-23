@@ -8,7 +8,7 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Intravenous oxycodone hits almost instantly with an intense, hot, whole-body wave of warmth and heavy chest-to-head euphoria, though many describe its IV rush as slightly sharper and less histaminic than morphine or heroin, wearing off quickly with a steeper craving rebound.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Medical skin patches release drug slowly through the skin over days. For Nicotin
 
 ## How this route feels different
 
-Through the skin, as with nicotine patches: slow and steady.
+Nicotine patches produce zero acute buzz or head rush; instead they quietly hold a flat, steady background nicotine floor all day so withdrawal irritability and cravings stay muted. Wearing a 24-hour patch overnight commonly triggers unusually vivid dreams.
 
 ## Timeline for this route
 

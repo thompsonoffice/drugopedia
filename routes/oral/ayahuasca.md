@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+A foul, bitter brew. After thirty to sixty minutes heaviness, purging, then closed-eye visions, strong emotion and a sense of presence for several hours.
 
 ## Timeline for this route
 

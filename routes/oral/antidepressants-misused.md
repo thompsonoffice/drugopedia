@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Taken in excess they mostly bring sickness, agitation or heavy sedation, sweating and tremor rather than a high, with seizure and serotonin risks.
 
 ## Timeline for this route
 

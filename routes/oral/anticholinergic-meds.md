@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Parched mouth, blurred near vision, hot skin and confused restlessness, talking to people who are not there. Rarely pleasant, often forgotten.
 
 ## Timeline for this route
 

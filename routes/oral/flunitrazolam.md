@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A strongly hypnotic compound: sudden heavy sleep, confusion and blank memory within a short time.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+Tablets sold as 7-OH feel far more like an opioid drug than kratom leaf: within fifteen to thirty minutes a distinct warm, itchy, sedated glow that fades in a few hours. Users describe rapid tolerance and sharp withdrawal that drives redosing.
 
 ## Timeline for this route
 

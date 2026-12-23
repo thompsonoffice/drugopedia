@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: A near-immediate slam into heaviness and often unconsciousness. Regular users describe short relief and fast-returning sickness, with xylazine or other additives making the drop longer and darker.
+
+Into a muscle: Still fast. Within minutes comes thick sedation with little build-up to warn of how deep it will go.
+
+Under the skin: Somewhat slower, but the strength is unpredictable and drowsiness can keep deepening well after it starts.
 
 ## Timeline for this route
 

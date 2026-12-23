@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Almost as fast as injecting, but in shorter, smaller waves with each breath. People describe a quick, warm, dreamy hit that fades fast, leading to frequent redosing.
+Each inhale gives an immediate thick heaviness that people describe as knocking them out, briefly satisfying and soon followed by craving.
 
 ## Timeline for this route
 

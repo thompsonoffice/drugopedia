@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+A moderately quick alcohol-like calm and sleepiness within an hour, with headache or fog after.
 
 ## Timeline for this route
 

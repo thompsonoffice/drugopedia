@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Groggy, dry and heavy within thirty minutes. Large amounts bring restlessness, racing heart and frightening hallucinations, not euphoria.
 
 ## Timeline for this route
 

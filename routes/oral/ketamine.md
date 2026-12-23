@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Swallowed ketamine feels heavier, slower, warmer, and noticeably more sedating and body-weighted than snorted ketamine because the liver converts most of it into norketamine — less crisp psychedelic sparkle, more drowsy numb calm.
 
 ## Timeline for this route
 

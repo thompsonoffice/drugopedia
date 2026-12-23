@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Slow and smooth: one to two hours before focus and motivation appear, holding most of the day with a softer landing.
 
 ## Timeline for this route
 

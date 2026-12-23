@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Calmer and less sedating than most benzodiazepines: a clear-headed easing of tension and fewer seizures, with tiredness and drooling in some.
 
 ## Timeline for this route
 

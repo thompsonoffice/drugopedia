@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Under the tongue, some benzodiazepines start a little faster than when swallowed. Medically used for alprazolam, lorazepam, and others in some countries, and buccal midazolam for seizures.
+Offers little over swallowing. Bitter in the mouth, with the same warm muscle looseness at about the same pace.
 
 ## Timeline for this route
 

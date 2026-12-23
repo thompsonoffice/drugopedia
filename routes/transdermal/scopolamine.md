@@ -8,7 +8,7 @@ Medical skin patches release drug slowly through the skin over days. For Scopola
 
 ## How this route feels different
 
-Through the skin, as with nicotine patches: slow and steady.
+The patch behind the ear eases motion sickness with dry mouth, drowsiness and sometimes blurred vision or confusion.
 
 ## Timeline for this route
 

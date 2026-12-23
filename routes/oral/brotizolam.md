@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Sleep arrives quickly, within half an hour, as heavy eyelids and drifting. It is short, and waking memory of the night can be patchy.
 
 ## Timeline for this route
 

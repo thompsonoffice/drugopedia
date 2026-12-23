@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+A codeine ester reported to act faster and somewhat stronger than codeine, with warmth, itch, drowsiness and nausea. Firsthand descriptions are rare.
 
 ## Timeline for this route
 

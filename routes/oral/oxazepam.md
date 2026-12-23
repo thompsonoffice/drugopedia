@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Slow and mild: two or three hours to peak, a gentle easing without much lift, favored because it rarely feels like a high.
 
 ## Timeline for this route
 

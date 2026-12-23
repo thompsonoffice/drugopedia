@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Nothing for two to three hours, then a warm, social, confident ease and later heavy sleepiness. The delay causes redosing, and withdrawal is rough.
 
 ## Timeline for this route
 

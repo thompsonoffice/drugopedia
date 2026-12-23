@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+A spray that hits within minutes: head rush, heavy eyes, quick pain relief, sometimes a chemical taste. The fade is fast and breathing can slow as it peaks.
 
 ## Timeline for this route
 

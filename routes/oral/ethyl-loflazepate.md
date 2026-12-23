@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Calm arrives gently and lasts for days, so it feels like a low, constant softening of anxiety more than an event.
 
 ## Timeline for this route
 

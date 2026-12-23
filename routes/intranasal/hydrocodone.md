@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+Burns and clogs, and much drips to the throat to be swallowed, so it comes on in stages: a slightly quicker light warmth, then the usual swallowed effect. Tablet fillers make it unpleasant.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Within thirty minutes or so a strong, plain heaviness with slurring and blackouts, similar to alprazolam, often in fake bars.
 
 ## Timeline for this route
 

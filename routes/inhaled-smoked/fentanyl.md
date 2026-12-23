@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Almost as fast as injecting, but in shorter, smaller waves with each breath. People describe a quick, warm, dreamy hit that fades fast, leading to frequent redosing.
+Each breath brings a near-instant wave of heaviness and blankness that fades quickly. People can slump over mid-use, still holding the device, with no warning.
 
 ## Timeline for this route
 

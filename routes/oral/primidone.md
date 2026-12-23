@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+The first days often bring dizziness, nausea and a drunk, wiped-out feeling, which fades into milder tiredness and less tremor.
 
 ## Timeline for this route
 

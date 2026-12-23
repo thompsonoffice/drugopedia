@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A very long-lasting, fairly smooth sedation. It builds up across days, so the fog grows without new doses being obvious.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+In seconds a ringing, soaring burst of exhilaration with numb lips and pounding heart, gone within minutes into restless craving and low mood.
 
 ## Timeline for this route
 

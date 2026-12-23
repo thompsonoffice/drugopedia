@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Over thirty to forty five minutes a chatty, warm, moderately euphoric lift, softer than by nose, fading within hours with a pull to redose.
 
 ## Timeline for this route
 

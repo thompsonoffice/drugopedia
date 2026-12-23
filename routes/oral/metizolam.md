@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A lighter etizolam-type effect: quick relaxation, shorter duration and drowsiness, with reports of mouth sores at heavy use.
 
 ## Timeline for this route
 

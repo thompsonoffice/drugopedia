@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Accounts describe a short, meperidine-like rush. Batches contaminated with MPTP caused burning on injection, then within days stiffness, slowed movement and permanent frozen parkinsonism.
+
+Into a muscle: Little firsthand description. Expect brief dizzy sedation, with the same risk of permanent nerve damage from contaminated synthesis.
+
+Under the skin: Essentially undocumented. Any mild sedation matters far less than the contamination danger.
 
 ## Timeline for this route
 

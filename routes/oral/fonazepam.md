@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A mild flunitrazepam metabolite giving gradual sedation and relaxation, described as softer than its parent. Data are sparse.
 
 ## Timeline for this route
 

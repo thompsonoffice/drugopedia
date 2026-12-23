@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Quiet wakefulness arriving over an hour or two. No rush, but headache, dry mouth and trouble sleeping.
 
 ## Timeline for this route
 

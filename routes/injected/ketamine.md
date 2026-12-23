@@ -8,7 +8,9 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injected: the fastest and most intense route, with the highest risks of overdose, infection, and vein damage. Medical injections are given with monitoring.
+Into a vein: Controlled clinical IV ketamine infusions (40 minutes for depression) feel smooth, dreamlike, and adjustable — floating gently outside everyday rumination — whereas a rapid IV bolus drops instantaneously into full dissociation or anesthesia.
+
+Into a muscle: IM ketamine delivers a far cleaner, deeper, and more enveloping dissociation than snorting — within 3 to 5 minutes gravity melts away smoothly with zero nasal drip, pulling directly into profound inward stillness or anesthetic trance.
 
 ## Timeline for this route
 

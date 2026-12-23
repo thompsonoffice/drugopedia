@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Takes a couple of hours to peak, then a mellow, relaxed state like a long diazepam that persists for days with stacking.
 
 ## Timeline for this route
 

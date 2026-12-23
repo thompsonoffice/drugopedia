@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+Swallowed immediate-release oxycodone builds smoothly over 20 to 45 minutes into a notably clean, warm, and slightly energizing opioid glow — easing physical pain and emotional tension while enhancing music and mood with less heavy sedation or nausea than morphine. Extended-release tablets rise far more gradually with a flatter, longer analgesic plateau and little rush.
 
 ## Timeline for this route
 

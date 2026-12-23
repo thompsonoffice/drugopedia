@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Less a knockout than the wake switch turning down: natural-feeling sleepiness over thirty to sixty minutes, sometimes vivid dreams, brief sleep paralysis or next-day grogginess.
 
 ## Timeline for this route
 

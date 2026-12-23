@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Swallowed zolpidem (Ambien) hits quickly with a light, dreamy, floaty calm — often described as 'Xanax++' because it melts anxiety like a lighter, airier benzodiazepine, though staying awake past the 20-minute sleep window frequently brings weird peripheral visual ripples, creepy or surreal waking-dream hallucinations, strong disinhibition, and next-day amnesia for texts, snacks, or conversations.
 
 ## Timeline for this route
 

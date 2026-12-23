@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+After about an hour, often with stomach gurgling, bright colors, crisp moving patterns, warm tactile sensation and giggly clarity, fading within several hours.
 
 ## Timeline for this route
 

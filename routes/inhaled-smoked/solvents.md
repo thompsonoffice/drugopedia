@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Fumes bring drunken dizziness, buzzing, giddiness and sometimes hallucinations for minutes, then nausea and pounding headache.
 
 ## Timeline for this route
 

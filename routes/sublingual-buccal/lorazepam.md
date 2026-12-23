@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Under the tongue, some benzodiazepines start a little faster than when swallowed. Medically used for alprazolam, lorazepam, and others in some countries, and buccal midazolam for seizures.
+Dissolved under the tongue, lorazepam has a much milder taste than bitter alprazolam and settles acute panic or nausea within 10 to 15 minutes with a clean, calm, drowsy smoothing of agitation.
 
 ## Timeline for this route
 

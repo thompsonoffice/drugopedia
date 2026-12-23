@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+A dab hits in seconds with a big cough, pressure behind the eyes, and a sudden heavy, spinning high that can turn into panic or passing out.
 
 ## Timeline for this route
 

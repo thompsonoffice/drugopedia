@@ -8,7 +8,7 @@ Medical skin patches release drug slowly through the skin over days. For Methylp
 
 ## How this route feels different
 
-Through the skin, as with nicotine patches: slow and steady.
+The patch takes about two hours to be felt, giving even concentration that continues a while after removal, with itchy skin.
 
 ## Timeline for this route
 

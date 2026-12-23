@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Inhaled nicotine from cigarettes or high-strength salt vapes hits the brain within 10 seconds: a crisp throat hit, quick head-rush buzz, lightened focus, and an instant paradoxical mix of alertness and calm as withdrawal tension clicks off. In non-tolerant users or with strong 5 percent vapes, it quickly tips into dizziness, cold sweats, and nausea.
 
 ## Timeline for this route
 

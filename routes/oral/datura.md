@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Hours after eating or drinking it, burning thirst, huge pupils, and true delirium that feels completely real, lasting a day or more.
 
 ## Timeline for this route
 

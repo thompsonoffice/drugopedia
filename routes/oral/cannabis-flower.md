@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Eaten in food once heated, it arrives late and feels deeper and more bodily than smoking, with long sleepiness. Raw plant does little.
 
 ## Timeline for this route
 

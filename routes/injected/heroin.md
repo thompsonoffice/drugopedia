@@ -8,7 +8,9 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Intravenous heroin produces the classic intense 'rush' within seconds: an overwhelming hot flush rising from the stomach through the chest and head, instant melting of pain and distress, heavy limbs, and deep dreamy sedation, followed by a shorter duration and harder craving drop-off.
+
+Into a muscle: IM injection skips the sharp IV rush and rises over 10 to 15 minutes into a thick, steady, long-lasting warm sedation and nodding.
 
 ## Timeline for this route
 

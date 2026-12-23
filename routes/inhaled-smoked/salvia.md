@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Within seconds gravity and space twist: being pulled, zipped or turned into objects, forgetting one has smoked, over in about five to fifteen minutes.
 
 ## Timeline for this route
 

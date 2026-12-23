@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Swallowed nicotine is poorly used by the body and mostly upsets the stomach: nausea, hiccups, dizziness and vomiting. Swallowed liquid can poison.
 
 ## Timeline for this route
 

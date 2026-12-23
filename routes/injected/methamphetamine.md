@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injected: the fastest and most intense route, with the highest risks of overdose, infection, and vein damage. Medical injections are given with monitoring.
+Into a vein: A sudden, powerful flash of pressure and euphoria within seconds, sometimes a cough or metallic taste, then hours of wired intensity and a harsh crash.
+
+Into a muscle: A strong climb over five to ten minutes without the flash, with a sore muscle.
+
+Under the skin: A slower, long stimulation with painful, inflamed spots.
 
 ## Timeline for this route
 

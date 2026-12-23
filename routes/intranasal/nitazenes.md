@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+Bitter, then within minutes a steep slide into nodding and memory gaps, more sedating than warm.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+Slow and mixed: a light opioid ease plus an antidepressant-like lift that can feel energizing or jittery. Sweating, nausea and dizziness are common, effects vary hugely between people, and seizures or serotonin toxicity can occur.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Given as suppositories in medicine, mainly when a patient cannot swallow. Absorp
 
 ## How this route feels different
 
-Rectal diazepam gel (Diastat) is used by families and caregivers to stop prolonged seizures.
+The gel feels cool and awkward going in. Within five to fifteen minutes heavy drowsiness, floppiness and slurred speech set in. It is given during long seizures, so the person usually remembers little and mainly wakes up groggy and wobbly.
 
 ## Timeline for this route
 

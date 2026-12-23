@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Triggers heavy histamine release, with burning, flushing, itching, a pounding head and dangerous drops in blood pressure. It is widely regarded as unsafe by vein, and any opioid glow is swamped.
+
+Into a muscle: A sleepy, dull warmth and pain relief within half an hour, with itching and a sore muscle.
+
+Under the skin: Slow, mild sedation and relief, often with a red, itchy patch at the site.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A long, even, moderate sedation as an active metabolite of flurazepam-type drugs, with lingering dullness.
 
 ## Timeline for this route
 

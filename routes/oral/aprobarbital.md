@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+An intermediate sleep barbiturate: woozy relaxation and drowsiness lasting through the night, with morning hangover. Accounts are old.
 
 ## Timeline for this route
 

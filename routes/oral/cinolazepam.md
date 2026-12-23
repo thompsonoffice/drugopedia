@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A sleep tablet that brings relaxed drowsiness within an hour, with fairly little anxiety-style euphoria and mild morning fog.
 
 ## Timeline for this route
 

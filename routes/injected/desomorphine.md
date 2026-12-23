@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: A very fast, strong, sedating wave that fades within a couple of hours or less, pushing people to repeat it. Homemade krokodil burns intensely and destroys veins, skin and flesh, and that damage quickly becomes the dominant experience.
+
+Into a muscle: Sleepiness and warmth arrive over minutes and are short-lived. With impure material, deep burning pain, swelling and dead tissue are likely.
+
+Under the skin: A slower, brief heaviness. Leakage of impure mixture under the skin is how the scaly, ulcerated wounds of krokodil form.
 
 ## Timeline for this route
 

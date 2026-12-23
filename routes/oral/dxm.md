@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Syrup or gels, nausea and itch, then robotic gait, slurred detachment, flanging sounds and odd visions for hours.
 
 ## Timeline for this route
 

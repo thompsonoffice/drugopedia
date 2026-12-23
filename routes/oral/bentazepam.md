@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A gentle daytime anxiety medicine. Within an hour or two tension loosens with some sleepiness and dry mouth, with little sense of a high.
 
 ## Timeline for this route
 

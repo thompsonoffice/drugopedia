@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+Swallowed heroin is rapidly converted by the liver almost entirely into morphine before reaching the brain, so it has no rush and feels virtually identical to oral morphine: slow, heavy, warm, sedating pain relief.
 
 ## Timeline for this route
 

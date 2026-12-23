@@ -8,7 +8,7 @@ Given as suppositories in medicine, mainly when a patient cannot swallow. Absorp
 
 ## How this route feels different
 
-Onset sits between swallowing and snorting. It is mostly used medically; experiences vary because absorption is uneven.
+Gradual relief with slightly less stomach upset at first, then the same sweaty, dizzy, two-sided feeling.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Slower and steadier than injecting or snorting, faster than swallowing for some drugs. There is no rush; people describe a gradual settling.
+Extraordinarily potent. A tablet under the tongue gives fast warmth and sedation within minutes that is gone within a few hours or less. The short arc was noted to drive frequent repeating, and breathing can fail with tiny errors.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Swallowed pregabalin (Lyrica) builds steadily over an hour into a uniquely warm, floaty, socially open, music-enhancing calm — blending alcohol-like looseness, subtle benzo anxiety relief, and light stimulating sparkle at moderate doses before settling into heavy, cozy sleepiness.
 
 ## Timeline for this route
 

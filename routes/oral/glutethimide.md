@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Slow, uneven drowsiness and drunkenness, dry mouth and blurred vision, with long, fluctuating sedation that can deepen again.
 
 ## Timeline for this route
 

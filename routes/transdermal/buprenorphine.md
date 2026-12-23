@@ -8,7 +8,7 @@ Medical skin patches release drug slowly through the skin over days. For Bupreno
 
 ## How this route feels different
 
-No rush and no clear peak; a slow, flat, constant effect over days. Medical patients mostly notice steady pain relief, drowsiness, and constipation.
+Low-dose transdermal buprenorphine patches (Butrans 5 to 20 mcg/hr) deliver quiet, flat, round-the-clock pain relief with virtually no buzz or sudden peaks.
 
 ## Timeline for this route
 

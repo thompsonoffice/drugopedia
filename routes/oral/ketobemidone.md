@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+Comes on within half an hour as firm pain relief with dizziness and sleepiness. Some describe it as strong but less euphoric than morphine, with a slightly spaced-out quality.
 
 ## Timeline for this route
 

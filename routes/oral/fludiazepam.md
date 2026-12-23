@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A potent small-dose tranquilizer giving quick relaxation and muscle looseness with sedation, similar to diazepam but less warm in limited accounts.
 
 ## Timeline for this route
 

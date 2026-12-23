@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Historically, oral methaqualone (Quaalude 300 mg, 'Lemmon 714') was famous for a warm, tingling, deeply loose, disinhibited euphoria unlike modern benzodiazepines — starting with numbing pins-and-needles in the fingers and lips, followed by heavy muscular looseness, social warmth, and intense physical relaxation that tipped rapidly into clumsy stumbling ataxia and blank blackout sleep if the dose crept even slightly high.
 
 ## Timeline for this route
 

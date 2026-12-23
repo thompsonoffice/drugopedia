@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for sedation, anesthesia, alcohol withdrawal, and status epilepticus. Effects can begin within a minute, and breathing must be monitored.
+Into a vein: A procedural sedative: within a minute or two a quick fade into drowsy amnesia, with a notably fast, clearer wake-up than midazolam.
+
+Into a muscle: Not an established route. It breaks down quickly in the body and no experience is documented.
+
+Under the skin: Not used under the skin. Felt effects are unknown.
 
 ## Timeline for this route
 

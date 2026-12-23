@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Like a strong antihistamine: dry mouth, slight stimulation or floatiness, then drowsiness. Excess brings delirium.
 
 ## Timeline for this route
 

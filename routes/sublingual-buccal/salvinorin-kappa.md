@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Slower and steadier than injecting or snorting, faster than swallowing for some drugs. There is no rush; people describe a gradual settling.
+Kappa-acting salvinorin analogs held in the mouth are barely described. Salvia-type action would suggest slow-building disorientation, body pressure and unpleasant strangeness, not opioid warmth.
 
 ## Timeline for this route
 

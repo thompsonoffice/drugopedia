@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Swallowed lorazepam feels smoother, cooler, and slightly more sedating and amnesic than alprazolam — lifting acute anxiety and physical agitation steadily over 30 to 45 minutes without as sharp a euphoric 'hit', leaving calm drowsiness and quiet muscle relaxation.
 
 ## Timeline for this route
 

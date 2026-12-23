@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Vaped in illicit cartridges, it causes seconds-fast dizziness, numbness, staggering, twitching and blackout, gone quickly.
 
 ## Timeline for this route
 

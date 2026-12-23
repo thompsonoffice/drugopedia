@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+A tipsy, easygoing calm within an hour, followed by sleepiness and unsteadiness, like a soft barbiturate.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injected: the fastest and most intense route, with the highest risks of overdose, infection, and vein damage. Medical injections are given with monitoring.
+Into a vein: IV cocaine produces an instantaneous, overwhelming auditory 'bell-ringer' rush (metallic ringing in the ears), intense chest-pounding euphoria, and immediate transition into jittery paranoia and severe craving within 15 minutes.
 
 ## Timeline for this route
 

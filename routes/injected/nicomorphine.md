@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Fatter-soluble than morphine, it gives a quicker, more heroin-like surge with flushing and a warm heavy drop within seconds.
+
+Into a muscle: Warmth and nodding build within about ten minutes, somewhat brisker than morphine by the same route.
+
+Under the skin: A moderate, gradual glow of relief and drowsiness with local stinging.
 
 ## Timeline for this route
 

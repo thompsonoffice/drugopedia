@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Seconds to a hard, racing high lasting minutes. Repeated hits lead to panic and psychosis.
 
 ## Timeline for this route
 

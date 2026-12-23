@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for sedation, anesthesia, alcohol withdrawal, and status epilepticus. Effects can begin within a minute, and breathing must be monitored.
+Into a vein: A veterinary sedative paired with tiletamine. In people the mix brings rapid dissociation, confusion and blackout.
+
+Into a muscle: Within minutes floppy sedation combined with ketamine-like unreality from the tiletamine partner, with agitated or nightmarish waking.
+
+Under the skin: Essentially undescribed in humans. Slower sedation and irritation would be expected.
 
 ## Timeline for this route
 

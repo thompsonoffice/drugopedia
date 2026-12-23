@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Deceptively slow for up to half an hour, then warm, heavy, introspective dissociation with wobbly walking.
 
 ## Timeline for this route
 

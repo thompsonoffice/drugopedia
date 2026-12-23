@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+A bitter drip, then within fifteen minutes a heavy, woozy, sometimes drunken sedation. Pain dulls, but many people feel spaced out, dizzy or uneasy more than euphoric. The first dose can knock someone flat.
 
 ## Timeline for this route
 

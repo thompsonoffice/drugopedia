@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+Not a medical route. People who snort tablets or film report burning, clogging and a slightly quicker onset of the same muted, long calm. In those using full opioids it can trigger withdrawal.
 
 ## Timeline for this route
 

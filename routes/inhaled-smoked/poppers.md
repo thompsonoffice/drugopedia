@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Sniffed vapor gives a hot face, pounding head rush and relaxed muscles for a minute or two, then headache.
 
 ## Timeline for this route
 

@@ -8,7 +8,9 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Hospital IV buprenorphine (Buprenex) relieves acute pain smoothly within minutes with less respiratory depression than full agonists, though non-medical IV injection of Suboxone films triggers acute naloxone-mediated withdrawal in full-agonist-dependent users and severe vein damage.
+
+Under the skin: Monthly extended-release subcutaneous buprenorphine (Sublocade, Brixadi) eliminates daily peaks and valleys completely — after a brief 30-second stinging pinch in the abdomen, it holds an invisible, rock-steady 24/7 floor of craving control and normalcy for a full month, with an ultra-gradual natural self-taper when discontinuing.
 
 ## Timeline for this route
 

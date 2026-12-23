@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Burning, then very strong long stimulation, obsessive focus and little warmth, with sleeplessness that can last days.
 
 ## Timeline for this route
 

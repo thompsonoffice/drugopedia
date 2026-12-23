@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Dipped smoke tastes of chemicals, then within minutes numb body, rubbery legs, unreality, and sometimes agitation or violent confusion with no pain felt.
 
 ## Timeline for this route
 

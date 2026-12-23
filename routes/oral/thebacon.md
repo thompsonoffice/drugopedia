@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+An old hydrocodone relative used for cough. Expected effects are a quieted cough, warmth, drowsiness and nausea. Modern firsthand accounts are essentially nonexistent.
 
 ## Timeline for this route
 

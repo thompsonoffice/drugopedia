@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Burning, foul products cause drunkenness with severe stomach pain and vomiting. Methanol or antifreeze can seem mild at first, then blind or kill.
 
 ## Timeline for this route
 

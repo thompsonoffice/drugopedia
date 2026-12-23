@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+A delayed, dense intoxication. Vaping acetates can release toxic ketene gas that harms lungs.
 
 ## Timeline for this route
 

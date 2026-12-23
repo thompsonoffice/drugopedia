@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+A few seconds of harsh vapor, then total dissolving of self and surroundings into overwhelming white intensity or terror, with little imagery, over within half an hour. People may thrash or go still.
 
 ## Timeline for this route
 

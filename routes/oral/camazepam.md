@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Mild anxiety relief with less grogginess than temazepam. A soft, functional calm over an hour or two.
 
 ## Timeline for this route
 

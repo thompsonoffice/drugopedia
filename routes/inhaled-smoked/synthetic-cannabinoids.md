@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Within seconds it can be nothing like cannabis: crushing confusion, pounding heart, vomiting, terror, collapse or seizures. Batches differ wildly.
 
 ## Timeline for this route
 

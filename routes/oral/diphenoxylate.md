@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+At medical use the main sensation is that diarrhea stops. There is usually no high. In excess, the added atropine brings dry mouth, hot flushed skin, blurred vision, racing heart and confusion alongside opioid drowsiness, which is miserable and dangerous.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Fast for a swallowed barbiturate: within fifteen to thirty minutes a warm, sloppy intoxication and then abrupt sleep.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+A slow climb of an hour or more into long, heavy, loving warmth with nausea and body load.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Slow and weak-feeling at first, then overheating, confusion and twitching. People mistake it for poor MDMA and take more.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Blue lotus tea is floral and mildly dreamy. Kanna tingles and can lift mood and ease social tension, with nausea or headache.
 
 ## Timeline for this route
 

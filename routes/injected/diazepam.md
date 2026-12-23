@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for sedation, anesthesia, alcohol withdrawal, and status epilepticus. Effects can begin within a minute, and breathing must be monitored.
+Into a vein: Within a minute or two the room softens and tilts, speech slurs and many forget everything that follows. The vein often burns.
+
+Into a muscle: Painful and slow, sometimes slower than swallowing, with patchy sedation and a sore muscle.
+
+Under the skin: Not recommended. It irritates tissue and absorbs erratically.
 
 ## Timeline for this route
 

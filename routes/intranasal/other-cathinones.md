@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Usually burning with a quick short lift and a strong wish for more. The specific compound changes everything.
 
 ## Timeline for this route
 

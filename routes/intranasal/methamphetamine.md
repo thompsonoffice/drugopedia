@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+A fierce sting, watering eyes and bitter drip, then a fast surge of euphoria and drive within minutes.
 
 ## Timeline for this route
 

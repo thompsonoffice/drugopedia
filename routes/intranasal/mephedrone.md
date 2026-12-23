@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Intense sting and chemical drip, then a fast, loving rush that fades in under an hour with strong urge to repeat.
 
 ## Timeline for this route
 

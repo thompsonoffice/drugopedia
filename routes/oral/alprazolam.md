@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Swallowed alprazolam climbs swiftly over 20 to 40 minutes into a crisp, heavy melting of panic and physical tension — quieting racing thoughts and social inhibition decisively. At higher doses it shifts quickly into heavy drowsiness, slurred speech, emotional flatness, and subtle 'delusions of sobriety' where impairment feels milder than it is.
 
 ## Timeline for this route
 

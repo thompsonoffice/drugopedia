@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Almost as fast as injecting, but in shorter, smaller waves with each breath. People describe a quick, warm, dreamy hit that fades fast, leading to frequent redosing.
+Inhaled, this action hits within seconds: reality bending or splitting, being pulled or folded, confusion and often fear, over in minutes. For specific analogs the experience is largely unstudied.
 
 ## Timeline for this route
 

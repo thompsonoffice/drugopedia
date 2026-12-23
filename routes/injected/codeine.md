@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Not a pleasant or accepted route. Codeine pushed into a vein releases a flood of histamine: burning flush, pounding headache, itching all over, swelling, a crash in blood pressure and possible collapse. There is little euphoria to speak of.
+
+Into a muscle: Where used for pain it gives a modest, sleepy relief within half an hour, with a sore injection site, flushing and itching. It feels much like the tablet, arriving a bit sooner.
+
+Under the skin: Mild, slow drowsiness and pain relief with stinging and itchy welts where it went in.
 
 ## Timeline for this route
 

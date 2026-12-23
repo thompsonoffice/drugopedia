@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: A veterinary immobilizer. Even traces cause dizziness, then within moments unconsciousness and stopped breathing.
+
+Into a muscle: Needlestick accidents describe quick lightheadedness, nausea, pinpoint pupils and collapse within minutes.
+
+Under the skin: Skin punctures or scratches can do the same, only slightly slower. It is a medical emergency, not an experience.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Almost as fast as injecting, but in shorter, smaller waves with each breath. People describe a quick, warm, dreamy hit that fades fast, leading to frequent redosing.
+Vaporizing heroin ('chasing the dragon') sends a rapid, warm, dreamy wave from the chest into the limbs within seconds — noticeably smoother and slightly gentler than an IV rush, settling quickly into heavy eyelids, deep comfort, itching, and classic nodding.
 
 ## Timeline for this route
 

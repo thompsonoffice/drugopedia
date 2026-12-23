@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: A very fast drop into heaviness, but the analogs differ: some wear off quickly, some like acetylfentanyl are weaker and last longer, and others act almost like carfentanil. The person cannot tell which by feel before it is too late.
+
+Into a muscle: Drowsiness gathers within minutes, with strength and length varying widely between analogs.
+
+Under the skin: A delayed, deceptive onset. Sedation may deepen long after it seemed mild.
 
 ## Timeline for this route
 

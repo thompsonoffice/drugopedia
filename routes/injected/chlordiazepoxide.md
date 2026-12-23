@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for sedation, anesthesia, alcohol withdrawal, and status epilepticus. Effects can begin within a minute, and breathing must be monitored.
+Into a vein: Slower to hit the brain than diazepam: heaviness, slurring and sleepiness over several minutes, used under monitoring for severe agitation or withdrawal.
+
+Into a muscle: Painful and erratically absorbed, so calm may come slowly and unevenly, sometimes hours late.
+
+Under the skin: Not an accepted route. Absorption and feeling are unreliable, with local soreness.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+A mild lift and less hunger, with dry mouth and some restlessness. Much gentler than amphetamine.
 
 ## Timeline for this route
 

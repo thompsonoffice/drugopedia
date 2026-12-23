@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Sniffed spray feels freezing, then a brief dizzy, ringing high with headache. The heart can stop suddenly, even the first time.
 
 ## Timeline for this route
 

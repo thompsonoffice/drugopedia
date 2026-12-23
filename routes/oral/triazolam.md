@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Fast and short: within twenty minutes sudden drowsiness. People may walk, talk or eat with no memory, and wake with rebound anxiety.
 
 ## Timeline for this route
 

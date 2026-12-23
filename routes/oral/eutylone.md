@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+A slow, weak MDMA-like warmth with more jitters than love, long insomnia, and often sold as something else.
 
 ## Timeline for this route
 

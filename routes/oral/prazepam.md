@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Very slow conversion to nordazepam, so calm creeps in over hours and feels flat and steady.
 
 ## Timeline for this route
 

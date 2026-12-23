@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: Unconsciousness arrives almost at once, often needing repeated naloxone. Survivors typically remember nothing.
+
+Into a muscle: Used to drop elephants. In a person, rapid profound sedation and stopped breathing within minutes.
+
+Under the skin: Even the slower route leads to unconsciousness. Nothing about it can be described as usable or felt for long.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Given as suppositories in medicine, mainly when a patient cannot swallow. Absorp
 
 ## How this route feels different
 
-Onset sits between swallowing and snorting. It is mostly used medically; experiences vary because absorption is uneven.
+Rectal suppositories deliver a swift, smooth, heavy wave of pain relief and warm sedation within 15 minutes, avoiding gastric nausea while maintaining a short 2-to-4-hour plateau.
 
 ## Timeline for this route
 

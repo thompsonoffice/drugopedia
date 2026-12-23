@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+Snorting immediate-release powder produces a sharper, faster front-loaded warm lift within minutes, accompanied by a bitter chemical drip down the throat and a brisker, punchier peak than swallowing, followed by a noticeably shorter plateau and more abrupt drop-off that drives redosing urges.
 
 ## Timeline for this route
 

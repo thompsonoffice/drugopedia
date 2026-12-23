@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Almost as fast as injecting, but in shorter, smaller waves with each breath. People describe a quick, warm, dreamy hit that fades fast, leading to frequent redosing.
+Smoke from foil gives an immediate dizzy, weighty wave with each inhale, bitter taste, then slumping. It fades within an hour or so and the pull to inhale again is constant.
 
 ## Timeline for this route
 

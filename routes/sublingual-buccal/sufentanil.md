@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Slower and steadier than injecting or snorting, faster than swallowing for some drugs. There is no rush; people describe a gradual settling.
+A hospital tablet that dissolves under the tongue, giving relief and drowsiness within fifteen to thirty minutes with some dizziness and nausea, without a sharp peak.
 
 ## Timeline for this route
 

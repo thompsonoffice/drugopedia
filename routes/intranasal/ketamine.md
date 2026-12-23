@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Intranasal ketamine rises smoothly over 10 minutes with a cool menthol-like chemical drip, softening body boundaries into weightless floatiness, warm music immersion, and dreamlike detachment; higher doses deepen into a quiet, inward 'K-hole' where the room dissolves into drifting architecture.
 
 ## Timeline for this route
 

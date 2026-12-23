@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Delayed one to two hours, a mellow heavy body and foggy calm, somewhat gentler than delta-9.
 
 ## Timeline for this route
 

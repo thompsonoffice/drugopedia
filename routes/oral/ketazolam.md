@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Slow anxiolytic and muscle relaxing effect, often described as less foggy than diazepam at medical use, with a long quiet tail.
 
 ## Timeline for this route
 

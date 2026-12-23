@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Muddy, peppery drink that numbs the lips, then clear-headed calm, sociability and heavy legs.
 
 ## Timeline for this route
 

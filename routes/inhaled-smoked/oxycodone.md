@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Almost as fast as injecting, but in shorter, smaller waves with each breath. People describe a quick, warm, dreamy hit that fades fast, leading to frequent redosing.
+Oxycodone burns poorly, so much is destroyed. People get a harsh, chemical, acrid smoke, a quick light wave that is weak and brief, coughing, and irritated lungs.
 
 ## Timeline for this route
 

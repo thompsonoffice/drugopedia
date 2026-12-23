@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+It behaves much like dihydrocodeine, to which the body partly converts it. The warmth arrives gradually, with heavy shoulders, itching and a mild, contented drowsiness. Reports are few, so how it differs from dihydrocodeine is not well established.
 
 ## Timeline for this route
 

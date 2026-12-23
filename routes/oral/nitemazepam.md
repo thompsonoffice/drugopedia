@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+A nimetazepam-type research compound bringing quick drowsiness and muscle looseness. Little is verified.
 
 ## Timeline for this route
 

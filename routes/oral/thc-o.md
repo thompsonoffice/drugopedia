@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Acts very late, sometimes hours, then a strong, heavy, spacey high that catches people off guard.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+Reduced appetite and a moderate energy lift over an hour, with jitters and dry mouth.
 
 ## Timeline for this route
 

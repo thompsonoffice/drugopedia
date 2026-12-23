@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Pungent and harsh on the stomach. Within thirty minutes a heavy drunken drowsiness, often with nausea and bad breath.
 
 ## Timeline for this route
 

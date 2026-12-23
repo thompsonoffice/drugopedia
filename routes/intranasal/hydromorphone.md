@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+A sharp sting, then within ten minutes a light, quick heaviness and itch that fades in a couple of hours.
 
 ## Timeline for this route
 

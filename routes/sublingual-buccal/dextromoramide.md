@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Slower and steadier than injecting or snorting, faster than swallowing for some drugs. There is no rush; people describe a gradual settling.
+Dissolving under the tongue hits slightly faster than swallowing with a brisk, warm rush into the chest and limbs, pronounced euphoria, and heavy eyelids peaking within 30 to 45 minutes.
 
 ## Timeline for this route
 

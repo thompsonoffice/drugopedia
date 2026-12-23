@@ -8,7 +8,7 @@ Vapor or smoke absorbed through the lungs, reaching the brain within seconds. Fo
 
 ## How this route feels different
 
-Smoked or vaped: effects in seconds to minutes, shorter duration, and strong reinforcement; damages the lungs and airways.
+Inhaled gas: tingling, throbbing wah-wah sound, floating giddiness and detachment within seconds, gone in a minute or two, sometimes headache.
 
 ## Timeline for this route
 

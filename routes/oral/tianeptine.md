@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing gives the slowest, smoothest, longest experience of the fast routes. There is no "rush"; instead the effects creep in over half an hour or more. Nausea is more common because the drug sits in the stomach. Pain relief lasts longer.
+At antidepressant use it is subtle. In the much larger amounts of misuse it gives a short, warm, upbeat opioid rush within half an hour that drops off within a couple of hours, followed by anxiety, sweating and a pull to repeat.
 
 ## Timeline for this route
 

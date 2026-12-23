@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually, with no rush; food can slow onset.
+Puts people to sleep within an hour. Its long-lived metabolite makes the next day feel hungover, slow and clumsy, worse with nightly use.
 
 ## Timeline for this route
 

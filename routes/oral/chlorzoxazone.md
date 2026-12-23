@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowing is the standard medical route. Effects build gradually; food can slow onset.
+Mild sleepiness and lightheadedness with looser muscles. Urine may turn orange.
 
 ## Timeline for this route
 

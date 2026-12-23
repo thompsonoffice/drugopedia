@@ -8,7 +8,7 @@ Swallowed as tablets, capsules, or liquids. The drug passes through the gut and 
 
 ## How this route feels different
 
-Swallowed: slower onset and longer effects; harder to judge, which tempts people to take more.
+A very long waking dream: ringing, severe incoordination, vomiting and replaying of memories for a day or more. It can stop the heart.
 
 ## Timeline for this route
 

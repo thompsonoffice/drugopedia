@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Medical nasal sprays (midazolam, diazepam) are used to stop seizures quickly. Snorting pills is a misuse route that brings faster onset, more blackouts, and nasal damage.
+The rescue spray stings, causes watery eyes and a bad taste. It is given during seizures, so most people mainly remember waking up groggy.
 
 ## Timeline for this route
 

@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-Snorted: faster onset than swallowing; damages the nose and sinuses.
+Usually burning, then numbness and unreality within minutes. Specifics are unknown for many.
 
 ## Timeline for this route
 

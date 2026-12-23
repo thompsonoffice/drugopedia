@@ -8,7 +8,7 @@ Given as suppositories in medicine, mainly when a patient cannot swallow. Absorp
 
 ## How this route feels different
 
-Onset sits between swallowing and snorting. It is mostly used medically; experiences vary because absorption is uneven.
+Rectal oxycodone rises noticeably faster and slightly more intensely than swallowing — giving a quick, warm, smooth body onset without nasal burn or bitter throat drip — while preserving most of oral oxycodone's 4-to-5-hour duration.
 
 ## Timeline for this route
 

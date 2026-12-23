@@ -8,7 +8,7 @@ Absorbed through the nasal lining into the bloodstream, faster than swallowing. 
 
 ## How this route feels different
 
-A noticeably quicker and sharper onset than swallowing, with a mild rush or 'drop' of warmth, a bitter drip in the throat, and a shorter overall duration.
+Morphine crosses the nose poorly. It burns, tastes bitter, and gives a weak, slow effect that mostly resembles swallowing what dripped down the throat.
 
 ## Timeline for this route
 

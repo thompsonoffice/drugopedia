@@ -8,7 +8,9 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Injection is a hospital route for sedation, anesthesia, alcohol withdrawal, and status epilepticus. Effects can begin within a minute, and breathing must be monitored.
+Into a vein: Hospital IV lorazepam produces an abrupt, deep, blanketing calm within 2 to 3 minutes — stopping active seizures, severe panic, or procedure anxiety rapidly, frequently followed by deep sleep and little memory of the procedure.
+
+Into a muscle: In emergency or psychiatric hospital care, an IM shot of lorazepam brings a reliable, heavy wave of tranquilization within 15 to 25 minutes — quieting severe agitation, alcohol withdrawal tremors, or panic into deep, calm sleep.
 
 ## Timeline for this route
 

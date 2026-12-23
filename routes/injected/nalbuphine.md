@@ -8,7 +8,11 @@ Delivered into a vein, muscle, or under the skin. Intravenous is the fastest and
 
 ## How this route feels different
 
-Intravenous use produces the classic 'rush': within seconds a hot, intense wave of pleasure from the stomach up through the chest and head, often compared to orgasm, sometimes with flushing, a heavy body, and a feeling of 'coming home'. It is shorter and the comedown is harder. Intramuscular and subcutaneous injection are slower, without much of a rush.
+Into a vein: A fast sleepy, lightheaded feeling with sweating. Often flat or uneasy rather than pleasant, and someone dependent on full opioids can be thrown into sudden aching, shaking withdrawal.
+
+Into a muscle: Relief and drowsiness over fifteen minutes, with a clammy, heavy-headed quality.
+
+Under the skin: Similar to the muscle route, a little slower, with mild stinging. Used in some hospitals to ease opioid itching, where little else is felt.
 
 ## Timeline for this route
 

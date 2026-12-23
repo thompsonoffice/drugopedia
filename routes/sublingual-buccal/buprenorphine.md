@@ -8,7 +8,7 @@ Absorbed through the lining of the mouth, partly skipping first-pass metabolism.
 
 ## How this route feels different
 
-Slower and steadier than injecting or snorting, faster than swallowing for some drugs. There is no rush; people describe a gradual settling.
+Dissolved under the tongue or inside the cheek, buprenorphine (Suboxone, Subutex, Belbuca) has a sharp citrus-or-bitter taste and settles steadily over 30 to 60 minutes into calm, grounded withdrawal relief and craving quiet. As a partial mu-opioid agonist with a ceiling effect, it feels clear-headed and steady rather than intensely euphoric in tolerant users, though opioid-naive people experience strong nausea and heavy sedation.
 
 ## Timeline for this route
 
